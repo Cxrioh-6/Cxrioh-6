@@ -9,8 +9,9 @@
 
 </div>
 
-# 👾 Moi ?:
-Je suis Cedric 👋<br><br>Juste un gars passionné par le code, l'électronique et tout ce qui se branche sur un ESP32 et un Arduino<br>
+# 👾 
+<br><br>2b || !2b<br>
+<br> That is the question? <br>
 
 
 ## 🌐 Socials:
