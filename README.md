@@ -10,8 +10,7 @@
 </div>
 
 # 👾 
-<br><br>2b || !2b<br>
-<br> That is the question? <br>
+<br>2b || !2b<br>That is the question? <br>
 
 
 ## 🌐 Socials:
